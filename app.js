@@ -10,6 +10,14 @@
   document.querySelectorAll('a.cta').forEach(function(a){a.addEventListener('click',function(){try{fbq('track','InitiateCheckout',{value:18.99,currency:'BRL'})}catch(e){}})});
   var q=new URLSearchParams(location.search),src=q.get('utm_content')||q.get('src')||'',sck=q.get('utm_campaign')||q.get('sck')||'';
   if(src||sck){document.querySelectorAll('a.cta').forEach(function(a){if(a.getAttribute('href').charAt(0)==='#')return;var u=new URL(a.href);if(src)u.searchParams.set('src',src);if(sck)u.searchParams.set('sck',sck);['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});a.href=u.toString();});}
+  var M=[['musc_01','Capa do complemento'],['musc_02','Corpo inteiro: vista anterior'],['musc_03','Corpo inteiro: vista posterior'],['musc_04','Músculos da face'],['musc_05','Abdome: as camadas'],['musc_06','Ombro: vista posterior'],['musc_07','Coxa: vista anterior'],['musc_08','Panturrilha'],['musc_09','Revisão: ligue o músculo à função']];
+  var t2=document.getElementById('mtrack2'),h2='';
+  for(var r2=0;r2<2;r2++){M.forEach(function(c){h2+='<figure class="slide"'+(r2?' aria-hidden="true"':'')+'><img src="imagens/'+c[0]+'.webp" alt="'+c[1]+'" loading="lazy"><figcaption>'+c[1]+'</figcaption></figure>';});}
+  t2.innerHTML=h2;
+  var mm=document.getElementById('mmarq');
+  mm.addEventListener('touchstart',function(){mm.classList.add('hold')},{passive:true});
+  mm.addEventListener('touchend',function(){mm.classList.remove('hold')});
+  mm.addEventListener('touchcancel',function(){mm.classList.remove('hold')});
   var bt=document.getElementById('btrack');
   [].slice.call(bt.children).forEach(function(c){var x=c.cloneNode(true);x.setAttribute('aria-hidden','true');bt.appendChild(x)});
   var bm=document.getElementById('bmarq');
