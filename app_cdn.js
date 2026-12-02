@@ -1,7 +1,7 @@
 (function(){
   var C=[['ficha_01','Ficha 1 · No enciende'],['ficha_02','Ficha 12 · No enfría'],['ficha_03','Ficha 6 · El compresor no arranca'],['ficha_04','Ficha 15 · Hielo en la batería'],['ficha_05','Ficha 19 · No calienta'],['ficha_06','Ficha 26 · Gotea la unidad interior'],['ficha_07','Ficha 33 · Vibración en la exterior'],['ficha_08','Ficha 37 · Mal olor'],['ficha_09','Ficha 41 · Fuga de refrigerante'],['ficha_10','Ficha 45 · Error de sonda'],['ficha_11','Ficha 49 · Una unidad no funciona'],['ficha_12','Ficha 55 · Equipo con R22']];
   var t=document.getElementById('mtrack'),h='';
-  for(var r=0;r<2;r++){C.forEach(function(c){h+='<figure class="slide"'+(r?' aria-hidden="true"':'')+'><img src="https://cdn.jsdelivr.net/gh/taynararafaelamessias-dev/exercicios-orgaos@442f1f7ca57f831ff5c3577e00b5449010844c65/imagens/'+c[0]+'.webp" alt="'+c[1]+'"><figcaption>'+c[1]+'</figcaption></figure>';});}
+  for(var r=0;r<2;r++){C.forEach(function(c){h+='<figure class="slide"'+(r?' aria-hidden="true"':'')+'><img src="https://cdn.jsdelivr.net/gh/taynararafaelamessias-dev/exercicios-orgaos@1f970f1d8d2c6a99eb02696df5fe56bda1f0f07b/imagens/'+c[0]+'.webp" alt="'+c[1]+'"><figcaption>'+c[1]+'</figcaption></figure>';});}
   t.innerHTML=h;
   function hold(el){el.addEventListener('touchstart',function(){el.classList.add('hold')},{passive:true});el.addEventListener('touchend',function(){el.classList.remove('hold')});el.addEventListener('touchcancel',function(){el.classList.remove('hold')});}
   hold(document.getElementById('marquee'));
