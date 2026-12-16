@@ -47,7 +47,7 @@ fbq('track', 'PageView');
 .plan li.x{color:#9aa3b2}.plan li.x::before{content:"✕ ";color:#c0c6d0}
 .plan .amount{font-size:2.6rem}
 .plan .how{font-size:.85rem;background:var(--postit);padding:10px 12px;border-radius:8px;margin:0 0 16px;text-align:left}
-.comp-head{text-align:center;margin-top:22px}.comp-head .ctag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.06em;padding:6px 14px;border-radius:999px}.comp-head .ctag.c2{background:var(--navy)}.comp-head h3{font-size:1.35rem;margin-top:10px}.comp-head p{color:var(--muted);max-width:46ch;margin:6px auto 0}.comp-checks{max-width:560px;margin:22px auto 0}#mtrack2{animation-duration:45s}
+.comp-head{text-align:center;margin-top:22px}.comp-head .ctag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.06em;padding:6px 14px;border-radius:999px}.comp-head .ctag.c2{background:var(--navy)}.comp-head h3{font-size:1.35rem;margin-top:10px}.comp-head p{color:var(--muted);max-width:46ch;margin:6px auto 0}.comp-checks{max-width:560px;margin:22px auto 0}#mtrack{animation-duration:80s}#mtrack2{animation-duration:70s}.bmarq .btrack{animation-duration:80s}.pkg .slide{width:80vw;max-width:400px}.pkg .bslide{width:88vw;max-width:560px}.pkg .slide figcaption{font-size:.95rem}
 .pkg{text-align:center}.pkg h2{margin-top:12px}.pkgtag{display:inline-block;background:var(--navy);color:#fff;font-weight:800;font-size:.85rem;letter-spacing:.1em;padding:7px 18px;border-radius:999px}.pkgtag.full{background:var(--green)}.pkg .amount{margin-top:14px}.pkgsub{font-weight:700;color:var(--navy);margin-top:6px;text-align:left}.pkg .checks{text-align:left}.pkgcta{margin-top:18px}.pkg-full{background:#fff;border-top:6px solid var(--green)}
 html{scroll-behavior:smooth}
 </style>
@@ -136,62 +136,19 @@ html{scroll-behavior:smooth}
     <div class="mtrack" id="mtrack2"></div>
   </div>
   <div class="wrap"><p class="pkgsub">Os 4 bônus por dentro:</p></div>
-  <div class="marquee bmarq" id="bmarq" aria-label="Os 4 bônus">
+  <div class="marquee bmarq" id="bmarq" aria-label="Páginas dos 4 bônus">
     <div class="mtrack btrack" id="btrack">
-      <article class="bcard" style="--bc:#0b7285">
-        <header class="bhead"><span>BÔNUS 1</span><h3>Mapa Rápido dos Sistemas</h3></header>
-        <div class="bbody">
-          <img class="bbox" src="imagens/bonus1_caixa.webp" alt="Bônus 1: Mapa Rápido dos Sistemas" loading="lazy">
-          <p class="bdesc">2 páginas para imprimir com todos os sistemas do corpo: os órgãos principais, a função de cada sistema e uma dica para a prova.</p>
-          <p class="blabel">Veja por dentro</p>
-          <div class="binside cut"><img src="imagens/b1_p1.webp" alt="Página do Mapa Rápido dos Sistemas" loading="lazy" width="580" height="273"><img src="imagens/b1_p2.webp" alt="Página do Mapa Rápido dos Sistemas" loading="lazy" width="580" height="273"></div>
-          <p class="smore">Página real do mapa · 2 páginas no total</p>
-          <p class="blabel">O que inclui</p>
-          <ul class="binc"><li>2 páginas A4 para imprimir</li><li>Órgãos e função de cada sistema</li><li>Uma dica para a prova em cada um</li><li>Indica os exercícios do caderno</li></ul>
-          <p class="bben"><b>Para que serve:</b> Revisar o corpo todo em 5 minutos antes da prova.</p>
-        </div>
-      </article>
-      <article class="bcard" style="--bc:#5f3dc4">
-        <header class="bhead"><span>BÔNUS 2</span><h3>100 Cartões de Memorização</h3></header>
-        <div class="bbody">
-          <img class="bbox" src="imagens/bonus2_caixa.webp" alt="Bônus 2: 100 Cartões de Memorização" loading="lazy">
-          <p class="bdesc">Cartões com a pergunta na frente e a resposta atrás. Imprime frente e verso, já alinhados, e recorta.</p>
-          <p class="blabel">Veja por dentro</p>
-          <div class="binside cut"><img src="imagens/b2_p1.webp" alt="Página do 100 Cartões de Memorização" loading="lazy" width="580" height="273"><img src="imagens/b2_p2.webp" alt="Página do 100 Cartões de Memorização" loading="lazy" width="580" height="273"></div>
-          <p class="smore">Página real dos cartões · 100 cartões no total</p>
-          <p class="blabel">O que inclui</p>
-          <ul class="binc"><li>100 cartões, 10 por sistema</li><li>Pergunta na frente, resposta e dado extra atrás</li><li>Instruções para estudar com 3 montinhos</li><li>Também dá para usar no tablet</li></ul>
-          <p class="bben"><b>Para que serve:</b> Revisar a qualquer hora: no ônibus, no intervalo ou antes de dormir.</p>
-        </div>
-      </article>
-      <article class="bcard" style="--bc:#2b8a3e">
-        <header class="bhead"><span>BÔNUS 3</span><h3>Cronograma de 28 Dias</h3></header>
-        <div class="bbody">
-          <img class="bbox" src="imagens/bonus3_caixa.webp" alt="Bônus 3: Cronograma de 28 Dias" loading="lazy">
-          <p class="bdesc">Os 60 exercícios do caderno distribuídos dia a dia em 28 dias, um sistema por vez, com dias de revisão e uma tabela para marcar seu progresso.</p>
-          <p class="blabel">Veja por dentro</p>
-          <div class="binside"><img src="imagens/b3_p1.webp" alt="Página do Cronograma de 28 Dias" loading="lazy" width="580" height="273"><img src="imagens/b3_p2.webp" alt="Página do Cronograma de 28 Dias" loading="lazy" width="580" height="273"><img src="imagens/b3_p3.webp" alt="Página do Cronograma de 28 Dias" loading="lazy" width="580" height="273"></div>
-          <p class="smore">Página real do cronograma · Semana 1 de 4</p>
-          <p class="blabel">O que inclui</p>
-          <ul class="binc"><li>28 dias organizados, 10–15 minutos por dia</li><li>Um dia de revisão por semana</li><li>Tabela de progresso dos 60 exercícios</li><li>Espaço para anotar o que errou</li></ul>
-          <p class="bben"><b>Para que serve:</b> Saber o que estudar a cada dia, sem se perder.</p>
-        </div>
-      </article>
-      <article class="bcard" style="--bc:#c92a2a">
-        <header class="bhead"><span>BÔNUS 4</span><h3>Simulado com 50 Questões Comentadas</h3></header>
-        <div class="bbody">
-          <img class="bbox" src="imagens/bonus4_caixa.webp" alt="Bônus 4: Simulado com 50 Questões Comentadas" loading="lazy">
-          <p class="bdesc">Um simulado de múltipla escolha com todos os sistemas, folha de respostas e gabarito comentado.</p>
-          <p class="blabel">Veja por dentro</p>
-          <div class="binside cut"><img src="imagens/b4_p1.webp" alt="Página do Simulado com 50 Questões Comentadas" loading="lazy" width="580" height="273"><img src="imagens/b4_p2.webp" alt="Página do Simulado com 50 Questões Comentadas" loading="lazy" width="580" height="273"></div>
-          <p class="smore">Página real do simulado · 50 questões no total</p>
-          <p class="blabel">O que inclui</p>
-          <ul class="binc"><li>50 questões com alternativas a, b, c e d</li><li>Folha de respostas para preencher</li><li>Gabarito comentado</li><li>Tabela de nota para ver o que revisar</li></ul>
-          <p class="bben"><b>Para que serve:</b> Conferir o que você já sabe e o que falta revisar.</p>
-        </div>
-      </article>
+      <figure class="slide bslide"><img src="imagens/b1_p1.webp" alt="Página real do Mapa Rápido dos Sistemas" loading="lazy" width="580" height="273"><figcaption>Bônus 1 · Mapa Rápido dos Sistemas</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b1_p2.webp" alt="Página real do Mapa Rápido dos Sistemas" loading="lazy" width="580" height="273"><figcaption>Bônus 1 · Mapa Rápido dos Sistemas</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b2_p1.webp" alt="Página real do 100 Cartões de Memorização" loading="lazy" width="580" height="273"><figcaption>Bônus 2 · 100 Cartões de Memorização</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b2_p2.webp" alt="Página real do 100 Cartões de Memorização" loading="lazy" width="580" height="273"><figcaption>Bônus 2 · 100 Cartões de Memorização</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b3_p1.webp" alt="Página real do Cronograma de 28 Dias" loading="lazy" width="580" height="273"><figcaption>Bônus 3 · Cronograma de 28 Dias</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b3_p2.webp" alt="Página real do Cronograma de 28 Dias" loading="lazy" width="580" height="273"><figcaption>Bônus 3 · Cronograma de 28 Dias</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b3_p3.webp" alt="Página real do Cronograma de 28 Dias" loading="lazy" width="580" height="273"><figcaption>Bônus 3 · Cronograma de 28 Dias</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b4_p1.webp" alt="Página real do Simulado com 50 Questões" loading="lazy" width="580" height="273"><figcaption>Bônus 4 · Simulado com 50 Questões</figcaption></figure>
+      <figure class="slide bslide"><img src="imagens/b4_p2.webp" alt="Página real do Simulado com 50 Questões" loading="lazy" width="580" height="273"><figcaption>Bônus 4 · Simulado com 50 Questões</figcaption></figure>
     </div>
-      </div>
+  </div>
   <div class="wrap pkgcta"><a class="cta" href="https://pay.hotmart.com/B109012492Y?checkoutMode=10">QUERO O PACOTE COMPLETO<small>R$ 29,90</small></a></div>
 </section>
 <section class="band-soft">
