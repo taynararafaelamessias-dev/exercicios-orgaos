@@ -1,5 +1,5 @@
 (function(){
-  var C=[['carrossel_01','Órgãos do tronco'],['carrossel_02','O coração: corte interno'],['carrossel_03','O olho: vista externa'],['carrossel_04','O encéfalo: corte sagital'],['carrossel_05','As meninges'],['carrossel_06','O néfron'],['carrossel_07','A orelha'],['carrossel_08','Os alvéolos'],['carrossel_09','A boca e os dentes'],['carrossel_10','Relacione cada órgão ao seu sistema'],['carrossel_11_completo','Plano Completo: órgãos + músculos + 4 bônus'],['carrossel_12_bonus1','Plano Completo · Bônus 1'],['carrossel_13_bonus2','Plano Completo · Bônus 2'],['carrossel_14_bonus3','Plano Completo · Bônus 3'],['carrossel_15_bonus4','Plano Completo · Bônus 4']];
+  var C=[['carrossel_01','Órgãos do tronco'],['carrossel_02','O coração: corte interno'],['carrossel_03','O olho: vista externa'],['carrossel_04','O encéfalo: corte sagital'],['carrossel_05','As meninges'],['carrossel_06','O néfron'],['carrossel_07','A orelha'],['carrossel_08','Os alvéolos'],['carrossel_09','A boca e os dentes'],['carrossel_10','Relacione cada órgão ao seu sistema']];
   var t=document.getElementById('mtrack'),h='';
   for(var r=0;r<2;r++){C.forEach(function(c){h+='<figure class="slide"'+(r?' aria-hidden="true"':'')+'><img src="imagens/'+c[0]+'.webp" alt="'+c[1]+'"><figcaption>'+c[1]+'</figcaption></figure>';});}
   t.innerHTML=h;
